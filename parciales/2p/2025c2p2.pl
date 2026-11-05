@@ -47,7 +47,7 @@ submelodia(sec(_,M2), S) :- submelodia(M2,S).
 % no tienen submelodías en común.
 
 % sinSubmelodiasEnComun(+M1,+M2)
-sinSubmelodíasEnComun(M1,M2) :-
+sinSubmelodiasEnComun(M1,M2) :-
     % submelodia(M1,S1), submelodia(M2,S2), S1 \= S2.
     % esta mal eso ya que devuelve muchos true o false, para cualquier par de submelodias
     not((submelodia(M1,S1), submelodia(M2,S2), S1 = S2)).
